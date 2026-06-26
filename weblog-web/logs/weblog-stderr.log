@@ -1,0 +1,96 @@
+ Consume Time£º5 ms 2026-06-26 14:48:23
+ Execute SQL£ºSELECT 1
+
+ Consume Time£º0 ms 2026-06-26 14:48:23
+ Execute SQL£ºSELECT id,username,password,create_time,update_time,is_deleted FROM t_user WHERE (username = 'admin')
+
+ Consume Time£º7 ms 2026-06-26 14:48:23
+ Execute SQL£ºUPDATE t_user SET password='$2a$10$1PX1iHmDCjkPFspGqeUg7e343qIIEICqOclP9989bSfGT.TKKllWC',update_time='2026-06-26T14:48:23.745158700' WHERE (username = 'admin')
+
+ Consume Time£º0 ms 2026-06-26 14:48:23
+ Execute SQL£ºSELECT COUNT( * ) FROM t_user_role WHERE (username = 'admin')
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT 1
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT COUNT(*) AS total FROM t_article WHERE (status = 1)
+
+ Consume Time£º1 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,title,cover,summary,content,category_id,read_num,is_top,status,create_time,update_time,is_deleted FROM t_article WHERE (status = 1) ORDER BY create_time DESC LIMIT 10
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_category
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 4)
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 2 , 3 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 5)
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 1 , 2 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 1)
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 1 , 2 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 2)
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 3 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 3)
+
+ Consume Time£º0 ms 2026-06-26 14:49:20
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 4 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT 1
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT COUNT(*) AS total FROM t_article WHERE (status = 1)
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,title,cover,summary,content,category_id,read_num,is_top,status,create_time,update_time,is_deleted FROM t_article WHERE (status = 1) ORDER BY create_time DESC LIMIT 10
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_category
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 4)
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 2 , 3 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 5)
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 1 , 2 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 1)
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 1 , 2 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 2)
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 3 )
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,article_id,tag_id,create_time,update_time,is_deleted FROM t_article_tag WHERE (article_id = 3)
+
+ Consume Time£º0 ms 2026-06-26 14:49:28
+ Execute SQL£ºSELECT id,name,create_time,update_time,is_deleted FROM t_tag WHERE id IN ( 4 )
+

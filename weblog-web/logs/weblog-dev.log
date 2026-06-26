@@ -1,0 +1,546 @@
+2026-06-26 12:43:32.889  INFO 13452 --- [main] c.q.weblog.web.WeblogWebApplication      : Starting WeblogWebApplication v0.0.1-SNAPSHOT using Java 1.8.0_311 on Lenovo with PID 13452 (D:\web-ai-code\weblog\weblog-vue3-14.10\weblog-web\target\weblog-web-0.0.1-SNAPSHOT.jar started by 24984 in D:\web-ai-code\weblog\weblog-vue3-14.10\weblog-web)
+2026-06-26 12:43:32.891  INFO 13452 --- [main] c.q.weblog.web.WeblogWebApplication      : The following profiles are active: dev
+2026-06-26 12:43:34.233  INFO 13452 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-06-26 12:43:34.242  INFO 13452 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26 12:43:34.243  INFO 13452 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-06-26 12:43:34.284  INFO 13452 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-26 12:43:34.284  INFO 13452 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1363 ms
+2026-06-26 12:43:35.461  INFO 13452 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-06-26 12:43:35.676  INFO 13452 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@21129f1f, org.springframework.security.web.context.SecurityContextPersistenceFilter@2ce6c6ec, org.springframework.security.web.header.HeaderWriterFilter@39d9314d, org.springframework.security.web.authentication.logout.LogoutFilter@418c5a9c, com.quanxiaoha.weblog.jwt.filter.TokenAuthenticationFilter@6e0f5f7f, com.quanxiaoha.weblog.jwt.filter.JwtAuthenticationFilter@5a9f4771, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@53251a66, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@50dfbc58, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6bf08014, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@282cb7c7, org.springframework.security.web.session.SessionManagementFilter@5b7a8434, org.springframework.security.web.access.ExceptionTranslationFilter@3c01cfa1, org.springframework.security.web.access.intercept.AuthorizationFilter@3370f42]
+2026-06-26 12:43:35.856  INFO 13452 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-06-26 12:43:35.856  INFO 13452 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-06-26 12:43:35.858  INFO 13452 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 2 custom documentation plugin(s)
+2026-06-26 12:43:35.882  INFO 13452 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-06-26 12:43:36.037  INFO 13452 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-06-26 12:43:36.053  INFO 13452 --- [main] c.q.weblog.web.WeblogWebApplication      : Started WeblogWebApplication in 3.423 seconds (JVM running for 3.758)
+2026-06-26 12:43:36.093  INFO 13452 --- [main] com.zaxxer.hikari.HikariDataSource       : Weblog-HikariCP - Starting...
+2026-06-26 12:43:36.209  INFO 13452 --- [main] com.zaxxer.hikari.HikariDataSource       : Weblog-HikariCP - Start completed.
+2026-06-26 12:43:36.285  INFO 13452 --- [main] c.q.weblog.admin.config.DataInitializer  : [init] 同步管理员密码为最新的 BCrypt 加密值
+2026-06-26 12:48:45.710  INFO 13452 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 12:48:45.710  INFO 13452 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26 12:48:45.711  INFO 13452 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-06-26 12:48:45.718  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:48:45.720  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:48:45.785  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:48:51.917  INFO 13452 --- [http-nio-8080-exec-3] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:48:51.917  INFO 13452 --- [http-nio-8080-exec-3] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:48:51.921  INFO 13452 --- [http-nio-8080-exec-3] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:48:51.994  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:48:51.996  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlzcyI6InF1YW54aWFvaGEiLCJpYXQiOjE3ODI0NDkzMzEsImV4cCI6MTc4MjQ1MjkzMX0.m3JWflpQwbvgPVQTSI6ugL9TqxzwdPH8y0ZXNLSORFgwmPiUuOH0gOVYv32ap7JZ78IYgvrd-owHV7pjVeAoXQ
+2026-06-26 12:48:51.996  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : Token: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlzcyI6InF1YW54aWFvaGEiLCJpYXQiOjE3ODI0NDkzMzEsImV4cCI6MTc4MjQ1MjkzMX0.m3JWflpQwbvgPVQTSI6ugL9TqxzwdPH8y0ZXNLSORFgwmPiUuOH0gOVYv32ap7JZ78IYgvrd-owHV7pjVeAoXQ
+2026-06-26 12:48:52.004  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : Token 校验成功
+2026-06-26 12:48:52.004  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : username: admin
+2026-06-26 12:48:52.009  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:48:52.009  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : userDetails: org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]]
+2026-06-26 12:48:52.009  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : authorities: [ROLE_ADMIN]
+2026-06-26 12:48:52.009  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : 认证成功！！！
+2026-06-26 12:48:52.051  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.c.aspect.ApiOperationLogAspect     : ====== 请求开始: [标签分页数据获取], 入参: {"current":1,"size":10,"name":null,"startDate":null,"endDate":null}, 请求类: AdminTagController, 请求方法: findTagPageList =================================== 
+2026-06-26 12:48:52.113  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.c.aspect.ApiOperationLogAspect     : ====== 请求结束: [标签分页数据获取], 耗时: 60ms, 出参: PageResponse(total=6, size=10, current=1, pages=1) =================================== 
+2026-06-26 12:48:52.127  INFO 13452 --- [http-nio-8080-exec-5] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:48:52.127  INFO 13452 --- [http-nio-8080-exec-5] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:48:52.143  INFO 13452 --- [http-nio-8080-exec-6] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:48:52.143  INFO 13452 --- [http-nio-8080-exec-6] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:48:52.152  INFO 13452 --- [http-nio-8080-exec-7] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:48:52.152  INFO 13452 --- [http-nio-8080-exec-7] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:49:13.334  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:49:13.334  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:49:13.334  INFO 13452 --- [http-nio-8080-exec-10] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:49:13.334  INFO 13452 --- [http-nio-8080-exec-10] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:49:13.334  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:49:13.334  INFO 13452 --- [http-nio-8080-exec-2] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:49:13.334  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:49:13.335  INFO 13452 --- [http-nio-8080-exec-2] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:55:15.096  INFO 13452 --- [http-nio-8080-exec-3] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:15.096  INFO 13452 --- [http-nio-8080-exec-3] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:55:15.101  INFO 13452 --- [http-nio-8080-exec-3] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:55:19.385  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:19.385  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:55:19.389 ERROR 13452 --- [http-nio-8080-exec-4] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception
+
+com.fasterxml.jackson.core.JsonParseException: Unexpected character ('\' (code 92)): was expecting double-quote to start field name
+ at [Source: (org.apache.catalina.connector.CoyoteInputStream); line: 1, column: 3]
+	at com.fasterxml.jackson.core.JsonParser._constructError(JsonParser.java:2391) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportError(ParserMinimalBase.java:735) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportUnexpectedChar(ParserMinimalBase.java:659) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._handleOddName(UTF8StreamJsonParser.java:2096) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._parseName(UTF8StreamJsonParser.java:1746) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser.nextFieldName(UTF8StreamJsonParser.java:1075) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.databind.deser.std.BaseNodeDeserializer._deserializeContainerNoRecursion(JsonNodeDeserializer.java:437) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.deser.std.JsonNodeDeserializer.deserialize(JsonNodeDeserializer.java:84) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.deser.std.JsonNodeDeserializer.deserialize(JsonNodeDeserializer.java:20) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:322) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.ObjectMapper._readTreeAndClose(ObjectMapper.java:4716) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readTree(ObjectMapper.java:3056) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.quanxiaoha.weblog.jwt.filter.JwtAuthenticationFilter.attemptAuthentication(JwtAuthenticationFilter.java:45) ~[weblog-module-jwt-0.0.1-SNAPSHOT.jar!/:0.0.1-SNAPSHOT]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:223) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:213) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at com.quanxiaoha.weblog.jwt.filter.TokenAuthenticationFilter.doFilterInternal(TokenAuthenticationFilter.java:98) ~[weblog-module-jwt-0.0.1-SNAPSHOT.jar!/:0.0.1-SNAPSHOT]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:110) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:80) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:211) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:183) ~[spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:197) ~[tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:135) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:382) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:895) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1732) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-9.0.56.jar!/:na]
+	at java.lang.Thread.run(Thread.java:748) [na:1.8.0_311]
+
+2026-06-26 12:55:34.186  INFO 13452 --- [http-nio-8080-exec-5] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:34.186  INFO 13452 --- [http-nio-8080-exec-5] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:55:34.190  INFO 13452 --- [http-nio-8080-exec-5] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:55:40.660  INFO 13452 --- [http-nio-8080-exec-6] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:40.660  INFO 13452 --- [http-nio-8080-exec-6] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:55:40.664  INFO 13452 --- [http-nio-8080-exec-6] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:55:40.731  INFO 13452 --- [http-nio-8080-exec-7] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:40.731  INFO 13452 --- [http-nio-8080-exec-7] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:55:40.741  INFO 13452 --- [http-nio-8080-exec-8] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:40.741  INFO 13452 --- [http-nio-8080-exec-8] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 12:55:40.759  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:40.759  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlzcyI6InF1YW54aWFvaGEiLCJpYXQiOjE3ODI0NDk3NDAsImV4cCI6MTc4MjQ1MzM0MH0.qWcIppOinvQXs5F7dGbnwZV1Pq6LuN1Geud2OX9V9l8cHCU__GShLRaJuFgNwQpLXhJEI1NBvdWL8icuqJ_oTg
+2026-06-26 12:55:40.759  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : Token: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlzcyI6InF1YW54aWFvaGEiLCJpYXQiOjE3ODI0NDk3NDAsImV4cCI6MTc4MjQ1MzM0MH0.qWcIppOinvQXs5F7dGbnwZV1Pq6LuN1Geud2OX9V9l8cHCU__GShLRaJuFgNwQpLXhJEI1NBvdWL8icuqJ_oTg
+2026-06-26 12:55:40.760  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : Token 校验成功
+2026-06-26 12:55:40.760  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : username: admin
+2026-06-26 12:55:40.764  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:55:40.764  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : userDetails: org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]]
+2026-06-26 12:55:40.764  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : authorities: [ROLE_ADMIN]
+2026-06-26 12:55:40.764  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : 认证成功！！！
+2026-06-26 12:55:40.764  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.c.aspect.ApiOperationLogAspect     : ====== 请求开始: [获取仪表盘基础统计], 入参: , 请求类: DashboardController, 请求方法: findDashboardStatistics =================================== 
+2026-06-26 12:55:40.781  INFO 13452 --- [http-nio-8080-exec-9] c.q.w.c.aspect.ApiOperationLogAspect     : ====== 请求结束: [获取仪表盘基础统计], 耗时: 15ms, 出参: {"success":true,"message":null,"errorCode":null,"data":{"articleTotalCount":3,"categoryTotalCount":5,"tagTotalCount":6,"pvTotalCount":240}} =================================== 
+2026-06-26 12:55:40.784  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 12:55:40.784  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlzcyI6InF1YW54aWFvaGEiLCJpYXQiOjE3ODI0NDk3NDAsImV4cCI6MTc4MjQ1MzM0MH0.qWcIppOinvQXs5F7dGbnwZV1Pq6LuN1Geud2OX9V9l8cHCU__GShLRaJuFgNwQpLXhJEI1NBvdWL8icuqJ_oTg
+2026-06-26 12:55:40.784  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : Token: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlzcyI6InF1YW54aWFvaGEiLCJpYXQiOjE3ODI0NDk3NDAsImV4cCI6MTc4MjQ1MzM0MH0.qWcIppOinvQXs5F7dGbnwZV1Pq6LuN1Geud2OX9V9l8cHCU__GShLRaJuFgNwQpLXhJEI1NBvdWL8icuqJ_oTg
+2026-06-26 12:55:40.786  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : Token 校验成功
+2026-06-26 12:55:40.786  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : username: admin
+2026-06-26 12:55:40.788  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 12:55:40.788  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : userDetails: org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, credentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_ADMIN]]
+2026-06-26 12:55:40.788  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : authorities: [ROLE_ADMIN]
+2026-06-26 12:55:40.788  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : 认证成功！！！
+2026-06-26 12:55:40.791  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.c.aspect.ApiOperationLogAspect     : ====== 请求开始: [文章分页数据获取], 入参: {"current":1,"size":10,"title":null,"startDate":null,"endDate":null}, 请求类: AdminArticleController, 请求方法: findArticlePageList =================================== 
+2026-06-26 12:55:40.811  INFO 13452 --- [http-nio-8080-exec-1] c.q.w.c.aspect.ApiOperationLogAspect     : ====== 请求结束: [文章分页数据获取], 耗时: 20ms, 出参: {"success":true,"message":null,"errorCode":null,"data":[{"id":1,"title":"Spring Boot 入门教程","cover":"https://picsum.photos/seed/spring/600/300","summary":"Spring Boot 是由 Pivotal 团队提供的全新框架，其设计目的是用来简化新 Spring 应用的初始搭建以及开发过程。","categoryId":1,"categoryName":"后端开发","tags":["Java","Spring Boot"],"readNum":100,"status":1,"createTime":"2026-06-26 12:04:02","updateTime":"2026-06-26 12:04:02"},{"id":2,"title":"Vue 3 组合式 API 详解","cover":"https://picsum.photos/seed/vue/600/300","summary":"Vue 3 引入了组合式 API（Composition API），它是一组基于函数的 API，让我们可以更灵活地组织组件逻辑。","categoryId":2,"categoryName":"前端开发","tags":["Vue"],"readNum":80,"status":1,"createTime":"2026-06-26 12:04:02","updateTime":"2026-06-26 12:04:02"},{"id":3,"title":"MySQL 索引优化实战","cover":"https://picsum.photos/seed/mysql/600/300","summary":"索引是 MySQL 中提高查询性能的重要手段，本文将介绍索引的原理和优化方法。","categoryId":3,"categoryName":"数据库","tags":["MySQL"],"readNum":60,"status":1,"createTime":"2026-06-26 12:04:02","updateTime":"2026-06-26 12:04:02"}],"total":3,"size":10,"current":1,"pages":1} =================================== 
+2026-06-26 13:03:56.082  INFO 13452 --- [http-nio-8080-exec-10] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:03:56.083  INFO 13452 --- [http-nio-8080-exec-10] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:03:56.087  INFO 13452 --- [http-nio-8080-exec-10] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 13:10:14.665  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:10:14.666  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:10:14.669  INFO 13452 --- [http-nio-8080-exec-4] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 13:51:11.024  INFO 16456 --- [main] c.q.weblog.web.WeblogWebApplication      : Starting WeblogWebApplication v0.0.1-SNAPSHOT using Java 1.8.0_311 on Lenovo with PID 16456 (D:\web-ai-code\weblog\weblog-vue3-14.10\weblog-web\target\weblog-web-0.0.1-SNAPSHOT.jar started by 24984 in D:\web-ai-code\weblog\weblog-vue3-14.10\weblog-web)
+2026-06-26 13:51:11.026  INFO 16456 --- [main] c.q.weblog.web.WeblogWebApplication      : The following profiles are active: dev
+2026-06-26 13:51:12.337  INFO 16456 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-06-26 13:51:12.344  INFO 16456 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26 13:51:12.344  INFO 16456 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-06-26 13:51:12.379  INFO 16456 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-26 13:51:12.379  INFO 16456 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1322 ms
+2026-06-26 13:51:13.465  INFO 16456 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-06-26 13:51:13.695  INFO 16456 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@732d0d24, org.springframework.security.web.context.SecurityContextPersistenceFilter@6aa61224, org.springframework.security.web.header.HeaderWriterFilter@327af41b, org.springframework.security.web.authentication.logout.LogoutFilter@2ce6c6ec, com.quanxiaoha.weblog.jwt.filter.TokenAuthenticationFilter@6e0f5f7f, com.quanxiaoha.weblog.jwt.filter.JwtAuthenticationFilter@1fb19a0, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@4416d64f, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@40317ba2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@45d2ade3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6ee4d9ab, org.springframework.security.web.session.SessionManagementFilter@c7045b9, org.springframework.security.web.access.ExceptionTranslationFilter@662706a7, org.springframework.security.web.access.intercept.AuthorizationFilter@10f7f7de]
+2026-06-26 13:51:13.868  INFO 16456 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-06-26 13:51:13.869  INFO 16456 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-06-26 13:51:13.871  INFO 16456 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 2 custom documentation plugin(s)
+2026-06-26 13:51:13.900  INFO 16456 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-06-26 13:51:14.046  INFO 16456 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-06-26 13:51:14.064  INFO 16456 --- [main] c.q.weblog.web.WeblogWebApplication      : Started WeblogWebApplication in 3.308 seconds (JVM running for 3.578)
+2026-06-26 13:51:14.108  INFO 16456 --- [main] com.zaxxer.hikari.HikariDataSource       : Weblog-HikariCP - Starting...
+2026-06-26 13:51:14.222  INFO 16456 --- [main] com.zaxxer.hikari.HikariDataSource       : Weblog-HikariCP - Start completed.
+2026-06-26 13:51:14.295  INFO 16456 --- [main] c.q.weblog.admin.config.DataInitializer  : [init] 同步管理员密码为最新的 BCrypt 加密值
+2026-06-26 13:51:32.406  INFO 16456 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 13:51:32.406  INFO 16456 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26 13:51:32.407  INFO 16456 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-06-26 13:51:32.414  INFO 16456 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:51:32.414  INFO 16456 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:51:32.428 ERROR 16456 --- [http-nio-8080-exec-1] c.q.w.c.e.GlobalExceptionHandler         : /blog/settings/detail request error, 
+
+org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:253) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:442) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:383) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:125) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:67) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:498) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1261) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1043) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:963) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:655) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:764) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) [tomcat-embed-websocket-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:327) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilterInternal(AuthorizationFilter.java:58) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:150) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:219) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:213) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at com.quanxiaoha.weblog.jwt.filter.TokenAuthenticationFilter.doFilterInternal(TokenAuthenticationFilter.java:98) [weblog-module-jwt-0.0.1-SNAPSHOT.jar!/:0.0.1-SNAPSHOT]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:110) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:80) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:211) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:183) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:197) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:135) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:382) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:895) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1732) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-9.0.56.jar!/:na]
+	at java.lang.Thread.run(Thread.java:748) [na:1.8.0_311]
+
+2026-06-26 13:51:47.941  INFO 16456 --- [http-nio-8080-exec-3] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:51:47.942  INFO 16456 --- [http-nio-8080-exec-3] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:51:47.943 ERROR 16456 --- [http-nio-8080-exec-3] c.q.w.c.e.GlobalExceptionHandler         : /blog/settings/detail request error, 
+
+org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:253) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:442) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:383) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:125) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:67) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:498) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1261) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1043) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:963) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:655) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:764) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) [tomcat-embed-websocket-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:327) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilterInternal(AuthorizationFilter.java:58) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:150) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:219) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:213) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at com.quanxiaoha.weblog.jwt.filter.TokenAuthenticationFilter.doFilterInternal(TokenAuthenticationFilter.java:98) [weblog-module-jwt-0.0.1-SNAPSHOT.jar!/:0.0.1-SNAPSHOT]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:110) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:80) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:211) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:183) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:197) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:135) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:382) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:895) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1732) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-9.0.56.jar!/:na]
+	at java.lang.Thread.run(Thread.java:748) [na:1.8.0_311]
+
+2026-06-26 13:51:58.307  INFO 16456 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:51:58.307  INFO 16456 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:52:02.918  INFO 16456 --- [http-nio-8080-exec-6] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:52:02.920  INFO 16456 --- [http-nio-8080-exec-6] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:52:08.073  INFO 16456 --- [http-nio-8080-exec-7] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:52:08.073  INFO 16456 --- [http-nio-8080-exec-7] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:52:08.087 ERROR 16456 --- [http-nio-8080-exec-7] c.q.w.c.e.GlobalExceptionHandler         : /article/list request error, 
+
+org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('c' (code 99)): was expecting double-quote to start field name; nested exception is com.fasterxml.jackson.core.JsonParseException: Unexpected character ('c' (code 99)): was expecting double-quote to start field name
+ at [Source: (PushbackInputStream); line: 1, column: 3]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:389) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.read(AbstractJackson2HttpMessageConverter.java:342) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodArgumentResolver.readWithMessageConverters(AbstractMessageConverterMethodArgumentResolver.java:185) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.readWithMessageConverters(RequestResponseBodyMethodProcessor.java:160) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:133) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:179) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:146) ~[spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1067) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:963) ~[spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:681) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883) [spring-webmvc-5.3.15.jar!/:5.3.15]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:764) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) [tomcat-embed-websocket-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:327) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilterInternal(AuthorizationFilter.java:58) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:150) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:219) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:213) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at com.quanxiaoha.weblog.jwt.filter.TokenAuthenticationFilter.doFilterInternal(TokenAuthenticationFilter.java:98) [weblog-module-jwt-0.0.1-SNAPSHOT.jar!/:0.0.1-SNAPSHOT]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:110) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:80) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:336) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:211) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:183) [spring-security-web-5.6.1.jar!/:5.6.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117) [spring-web-5.3.15.jar!/:5.3.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:197) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:135) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:382) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:895) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1732) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-9.0.56.jar!/:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-9.0.56.jar!/:na]
+	at java.lang.Thread.run(Thread.java:748) [na:1.8.0_311]
+Caused by: com.fasterxml.jackson.core.JsonParseException: Unexpected character ('c' (code 99)): was expecting double-quote to start field name
+ at [Source: (PushbackInputStream); line: 1, column: 3]
+	at com.fasterxml.jackson.core.JsonParser._constructError(JsonParser.java:2391) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportError(ParserMinimalBase.java:735) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportUnexpectedChar(ParserMinimalBase.java:659) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._handleOddName(UTF8StreamJsonParser.java:2096) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._parseName(UTF8StreamJsonParser.java:1746) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser.nextFieldName(UTF8StreamJsonParser.java:1075) ~[jackson-core-2.13.1.jar!/:2.13.1]
+	at com.fasterxml.jackson.databind.deser.std.MapDeserializer._readAndBindStringKeyMap(MapDeserializer.java:582) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.deser.std.MapDeserializer.deserialize(MapDeserializer.java:437) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.deser.std.MapDeserializer.deserialize(MapDeserializer.java:32) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:322) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4674) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3682) ~[jackson-databind-2.13.2.jar!/:2.13.2]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:378) ~[spring-web-5.3.15.jar!/:5.3.15]
+	... 98 common frames omitted
+
+2026-06-26 13:52:15.343  INFO 16456 --- [http-nio-8080-exec-8] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:52:15.344  INFO 16456 --- [http-nio-8080-exec-8] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:52:25.893  INFO 16456 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 13:52:25.893  INFO 16456 --- [http-nio-8080-exec-9] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 13:52:25.949  INFO 16456 --- [http-nio-8080-exec-9] c.q.w.jwt.service.UserDetailServiceImpl  : roles: [ROLE_ADMIN]
+2026-06-26 14:48:19.527  INFO 34592 --- [main] c.q.weblog.web.WeblogWebApplication      : Starting WeblogWebApplication v0.0.1-SNAPSHOT using Java 17.0.18 on Lenovo with PID 34592 (D:\web-ai-code\weblog\weblog-vue3-14.10\weblog-web\target\weblog-web-0.0.1-SNAPSHOT.jar started by 24984 in D:\web-ai-code\weblog\weblog-vue3-14.10\weblog-web)
+2026-06-26 14:48:19.529  INFO 34592 --- [main] c.q.weblog.web.WeblogWebApplication      : The following profiles are active: dev
+2026-06-26 14:48:21.213  INFO 34592 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-06-26 14:48:21.234  INFO 34592 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26 14:48:21.236  INFO 34592 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-06-26 14:48:21.305  INFO 34592 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-26 14:48:21.305  INFO 34592 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1738 ms
+2026-06-26 14:48:22.420  INFO 34592 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-06-26 14:48:22.753  INFO 34592 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3af356f, org.springframework.security.web.context.SecurityContextPersistenceFilter@21719a0, org.springframework.security.web.header.HeaderWriterFilter@40ab8a8, org.springframework.security.web.authentication.logout.LogoutFilter@6050462a, com.quanxiaoha.weblog.jwt.filter.TokenAuthenticationFilter@1c25b8a7, com.quanxiaoha.weblog.jwt.filter.JwtAuthenticationFilter@4443ef6f, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@c446b14, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2eb79cbe, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7923f5b3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7e46d648, org.springframework.security.web.session.SessionManagementFilter@65cc8228, org.springframework.security.web.access.ExceptionTranslationFilter@5467eea4, org.springframework.security.web.access.intercept.AuthorizationFilter@3e83c18]
+2026-06-26 14:48:23.261  INFO 34592 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-06-26 14:48:23.262  INFO 34592 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-06-26 14:48:23.265  INFO 34592 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 2 custom documentation plugin(s)
+2026-06-26 14:48:23.299  INFO 34592 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-06-26 14:48:23.433  INFO 34592 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-06-26 14:48:23.459  INFO 34592 --- [main] c.q.weblog.web.WeblogWebApplication      : Started WeblogWebApplication in 4.373 seconds (JVM running for 4.779)
+2026-06-26 14:48:23.497  WARN 34592 --- [main] c.b.m.c.t.support.ReflectLambdaMeta      : Unable to make field private final java.lang.Class java.lang.invoke.SerializedLambda.capturingClass accessible: module java.base does not "opens java.lang.invoke" to unnamed module @3f3afe78
+2026-06-26 14:48:23.506  INFO 34592 --- [main] com.zaxxer.hikari.HikariDataSource       : Weblog-HikariCP - Starting...
+2026-06-26 14:48:23.670  INFO 34592 --- [main] com.zaxxer.hikari.HikariDataSource       : Weblog-HikariCP - Start completed.
+2026-06-26 14:48:23.742  INFO 34592 --- [main] c.q.weblog.admin.config.DataInitializer  : [init] 同步管理员密码为最新的 BCrypt 加密值
+2026-06-26 14:48:35.947  INFO 34592 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 14:48:35.947  INFO 34592 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26 14:48:35.948  INFO 34592 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-06-26 14:48:35.964  INFO 34592 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 14:48:35.965  INFO 34592 --- [http-nio-8080-exec-1] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 14:49:20.798  INFO 34592 --- [http-nio-8080-exec-2] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 14:49:20.799  INFO 34592 --- [http-nio-8080-exec-2] c.q.w.j.f.TokenAuthenticationFilter      : header: null
+2026-06-26 14:49:28.713  INFO 34592 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : ======= TokenAuthenticationFilter 执行了 =======
+2026-06-26 14:49:28.716  INFO 34592 --- [http-nio-8080-exec-4] c.q.w.j.f.TokenAuthenticationFilter      : header: null
